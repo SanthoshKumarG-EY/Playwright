@@ -2,7 +2,7 @@
     "user":{
         "username": "standard_user",
         "password": "secret_sauce",
-        "pin": "12345",
+        "pin": "123456",
         "textVal": "Thank you for your order!",
         "products": [
             "Sauce Labs Backpack",
