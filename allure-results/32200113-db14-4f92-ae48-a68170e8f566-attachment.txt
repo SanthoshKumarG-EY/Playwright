@@ -1,0 +1,12 @@
+Sauce Labs Backpack : Sauce Labs Backpack
+Sauce Labs Bike Light : Sauce Labs Bike Light
+Sauce Labs Bolt T-Shirt : Sauce Labs Onesie
+Sauce Labs Fleece Jacket : Test.allTheThings() T-Shirt (Red)
+Sauce Labs Onesie : undefined
+Test.allTheThings() T-Shirt (Red) : undefined
+Map(4) {
+  'Sauce Labs Backpack' => '$29.99',
+  'Sauce Labs Bike Light' => '$9.99',
+  'Sauce Labs Onesie' => '$7.99',
+  'Test.allTheThings() T-Shirt (Red)' => '$15.99'
+}

@@ -1,0 +1,24 @@
+{
+    "user":{
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "pin": "12345",
+        "textVal": "Thank you for your order!",
+        "products": [
+            "Sauce Labs Backpack",
+            "Sauce Labs Fleece Jacket"
+        ]
+    },
+
+    "products": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light",
+        "Sauce Labs Onesie",
+        "Test.allTheThings() T-Shirt (Red)"
+    ],
+
+    "removeproducts": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Onesie"
+    ]
+}

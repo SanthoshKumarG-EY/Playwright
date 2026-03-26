@@ -1,0 +1,67 @@
+{
+    "users": [
+        {
+            "Case" : "standard_user",
+            "username": "standard_user",
+            "password": "secret_sauce",
+            "Result": "Pass",
+            "textVal": "Swag Labs"
+        },
+        {
+            "Case" : "locked_out_user",
+            "username": "locked_out_user",
+            "password": "secret_sauce",
+            "Result": "Fail",
+            "textVal": "Epic sadface: Sorry, this user has been locked out."
+        },
+        {
+            "Case" : "problem_user",
+            "username": "problem_user",
+            "password": "secret_sauce",
+            "Result": "Pass",
+            "textVal": "Swag Labs"
+        },
+        {
+            "Case" : "performance_glitch_user",
+            "username": "performance_glitch_user",
+            "password": "secret_sauce",
+            "Result": "Pass",
+            "textVal": "Swag Labs"
+        },
+        {
+            "Case" : "error_user",
+            "username": "error_user",
+            "password": "secret_sauce",
+            "Result": "Pass",
+            "textVal": "Swag Labs"
+        },
+        {
+            "Case" : "visual_user",
+            "username": "visual_user",
+            "password": "secret_sauce",
+            "Result": "Pass",
+            "textVal": "Swag Labs"
+        },
+        {
+            "Case" : "Password required",
+            "username": "standard_user",
+            "password": "",
+            "Result": "Fail",
+            "textVal": "Epic sadface: Password is required"
+        },
+        {
+            "Case" : "Username required",
+            "username": "",
+            "password": "secret_sauce",
+            "Result": "Fail",
+            "textVal": "Epic sadface: Username is required"
+        },
+        {
+            "Case" : "Incorrect credentials",
+            "username": "sauce",
+            "password": "secret",
+            "Result": "Fail",
+            "textVal": "Epic sadface: Username and password do not match any user in this service"
+        }
+    ]
+}
